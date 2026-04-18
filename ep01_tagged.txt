@@ -1,0 +1,137 @@
+[SCENE: cold_open]
+[AMBIENT: outdoor_winter  vol:8]
+
+[EMOTION: tense]  [PACE: slow]
+Burlington, Ontario. February. [PAUSE: 0.8s] 6:47 in the morning.
+
+[SFX: phone_ring  vol:70] [PAUSE: 0.6s]
+The call comes in before the coffee's done brewing.
+
+[MUSIC: switch:noir_ambient  fade:3s]
+[EMOTION: somber]
+A woman named Patricia Sohn — 58 years old, retired schoolteacher — is found face down in her kitchen by her son. He'd come to drop off groceries. Found the door unlocked. Found the dog barking at nothing in the hallway.
+
+[PAUSE: 1.5s]
+[EMOTION: grim]
+Found her alive. [PAUSE: 0.8s] Barely.
+
+[SFXSTING: low_boom]  [PAUSE: 1.2s]
+[EMOTION: cold]
+Her carboxyhemoglobin level was thirty-two percent.
+[PAUSE: 1.0s]
+That's a number that means nothing to most people. To me, it means she was four hours from not waking up at all.
+
+[PAUSE: 2.0s]
+[MUSIC: swell  to:55  hold:2s  fade:3s]
+[EMOTION: grim]  [PACE: slow]
+No fire. [PAUSE: 0.5s] No explosion. [PAUSE: 0.5s] No smell.
+[PAUSE: 1.5s]
+Nothing in the house [EMPHASIS: looked] wrong. Nothing announced itself.
+
+[EMOTION: reflective]
+That's the thing about carbon monoxide. It doesn't announce itself. It doesn't ask permission. It just comes in, sits down, and starts doing its work — quiet, patient, invisible.
+
+[PAUSE: 1.5s]
+[EMOTION: grim]
+My name is Ray Colt.
+
+[PAUSE: 0.8s]
+I've been investigating gas incidents for eleven years — not as a firefighter, not as an inspector. I work insurance. [EMPHASIS: I follow the money.] And the money, in this business, always leads back to the same place: a piece of equipment that failed, a procedure that was skipped, or a technician who didn't know what he was looking at.
+
+[PAUSE: 0.6s]
+[EMOTION: somber]  [PACE: slow]
+Sometimes all three.
+
+[PAUSE: 1.5s]
+[MUSIC: swell  to:45  hold:1.5s  fade:2s]
+[EMOTION: grim]
+This is The Gas Files. And this is the case of Patricia Sohn.
+
+[BREAK: long]
+
+[SCENE: investigation]
+[CHAPTER: Act One — The Scene]
+
+[EMOTION: neutral]  [PACE: normal]
+The house is a 1960s split-level in a quiet neighbourhood outside Burlington. Aluminum siding. Single-car garage. The kind of house that's been updated just enough that nobody ever questions it.
+
+[EMOTION: grim]
+The furnace is in the utility room off the kitchen — a mid-efficiency natural gas unit, installed in 2009. Serviced, according to the records I pull, by a licensed gas technician fourteen months prior. Clean bill of health.
+
+[PAUSE: 1.0s]
+[EMOTION: tense]
+So what went wrong?
+
+[BREAK: short]
+
+[EMOTION: neutral]
+The answer starts in the flue — the exhaust vent that carries combustion gases out of the house. In a properly functioning furnace, those gases travel up and out. Carbon monoxide, nitrogen dioxide, water vapor — all of it exits the building. That's the deal. That's the design.
+
+[PAUSE: 0.8s]
+But somewhere between the furnace and the exterior vent cap, something had partially collapsed. Not fully blocked. [EMPHASIS: Partially.] And that distinction matters more than most people realize.
+
+[PAUSE: 0.8s]
+A full blockage trips the high-limit switch. The furnace shuts off. You call a technician. Crisis averted.
+
+[PAUSE: 1.0s]
+[EMOTION: grim]
+A [EMPHASIS: partial] blockage? The furnace keeps running. It keeps burning. It just can't vent properly. So the combustion gases — including the CO — start spilling back into the living space. Slowly. Invisibly.
+
+[PAUSE: 0.8s]
+[SFXLOOP: furnace_hum  vol:12]
+In the business, we call it backdrafting. In the real world, it's what put Patricia Sohn on her kitchen floor.
+
+[BREAK: scene]
+
+[SCENE: reckoning]
+[CHAPTER: Act Three — The Reckoning]
+
+[SFXLOOP: stop:furnace_hum  fade:2s]
+[EMOTION: somber]  [PACE: slow]
+Patricia Sohn spent eleven days in hospital. Hyperbaric oxygen therapy. Neurological monitoring. Cognitive testing.
+
+[PAUSE: 1.0s]
+She was lucky. I don't use that word lightly in this job.
+
+[PAUSE: 0.8s]
+[EMOTION: grim]
+The claim settles. I won't tell you the number. But I'll tell you it was significantly more than the cost of replacing a deteriorated vent connector.
+
+[PAUSE: 1.2s]
+[MUSIC: swell  to:40  hold:2s  fade:3s]
+[EMOTION: somber]  [PACE: slow]
+It always is.
+
+[BREAK: long]
+
+[SCENE: outro]
+[MUSIC: switch:resolution  fade:4s]
+[EMOTION: reflective]  [PACE: slow]
+Patricia is doing alright now. Some memory gaps. She tires easily.
+
+[PAUSE: 0.8s]
+She got a CO detector. First thing she did when she got home from the hospital. Her son installed it himself.
+
+[PAUSE: 1.5s]
+[EMOTION: grim]
+I find that part hard to read, every time I look at the file. Not because it's sad — though it is — but because of how simple it was. How close she came. And how ordinary the failure was that brought her there.
+
+[PAUSE: 1.0s]
+[EMOTION: somber]  [PACE: slow]
+No explosion. No fire.
+[PAUSE: 0.8s]
+Just a vent connector that nobody replaced, and a house that kept the cold out and the CO in.
+
+[PAUSE: 2.0s]
+[EMOTION: reflective]
+I'm Ray Colt. I follow the money. And the money, as always, led me back here — to the work that was skipped, to the code that was ignored, and to a woman who almost didn't make it to spring.
+
+[PAUSE: 1.0s]
+[EMOTION: grim]
+This has been The Gas Files.
+
+[PAUSE: 0.8s]
+[EMOTION: reflective]  [PACE: slow]
+Stay sharp out there.
+
+[MUSIC: stop  fade:5s]

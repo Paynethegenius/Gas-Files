@@ -1,0 +1,3812 @@
+[
+  {
+    "word": "Burlington,",
+    "char_offset": 0,
+    "start_ms": 0,
+    "end_ms": 825
+  },
+  {
+    "word": "Ontario.",
+    "char_offset": 12,
+    "start_ms": 923,
+    "end_ms": 1523
+  },
+  {
+    "word": "February.",
+    "char_offset": 21,
+    "start_ms": 1615,
+    "end_ms": 2290
+  },
+  {
+    "word": "6:47",
+    "char_offset": 31,
+    "start_ms": 2384,
+    "end_ms": 2684
+  },
+  {
+    "word": "in",
+    "char_offset": 36,
+    "start_ms": 2769,
+    "end_ms": 2919
+  },
+  {
+    "word": "the",
+    "char_offset": 39,
+    "start_ms": 2999,
+    "end_ms": 3224
+  },
+  {
+    "word": "morning.",
+    "char_offset": 43,
+    "start_ms": 3307,
+    "end_ms": 3907
+  },
+  {
+    "word": "The",
+    "char_offset": 52,
+    "start_ms": 3999,
+    "end_ms": 4224
+  },
+  {
+    "word": "call",
+    "char_offset": 56,
+    "start_ms": 4307,
+    "end_ms": 4607
+  },
+  {
+    "word": "comes",
+    "char_offset": 61,
+    "start_ms": 4692,
+    "end_ms": 5067
+  },
+  {
+    "word": "in",
+    "char_offset": 67,
+    "start_ms": 5153,
+    "end_ms": 5303
+  },
+  {
+    "word": "before",
+    "char_offset": 70,
+    "start_ms": 5384,
+    "end_ms": 5834
+  },
+  {
+    "word": "the",
+    "char_offset": 77,
+    "start_ms": 5923,
+    "end_ms": 6148
+  },
+  {
+    "word": "coffee's",
+    "char_offset": 81,
+    "start_ms": 6230,
+    "end_ms": 6830
+  },
+  {
+    "word": "done",
+    "char_offset": 90,
+    "start_ms": 6923,
+    "end_ms": 7223
+  },
+  {
+    "word": "brewing.",
+    "char_offset": 95,
+    "start_ms": 7307,
+    "end_ms": 7907
+  },
+  {
+    "word": "A",
+    "char_offset": 104,
+    "start_ms": 7999,
+    "end_ms": 8099
+  },
+  {
+    "word": "woman",
+    "char_offset": 106,
+    "start_ms": 8153,
+    "end_ms": 8528
+  },
+  {
+    "word": "named",
+    "char_offset": 112,
+    "start_ms": 8615,
+    "end_ms": 8990
+  },
+  {
+    "word": "Patricia",
+    "char_offset": 118,
+    "start_ms": 9076,
+    "end_ms": 9676
+  },
+  {
+    "word": "Sohn",
+    "char_offset": 127,
+    "start_ms": 9769,
+    "end_ms": 10069
+  },
+  {
+    "word": "\u2014",
+    "char_offset": 132,
+    "start_ms": 10153,
+    "end_ms": 10253
+  },
+  {
+    "word": "58",
+    "char_offset": 134,
+    "start_ms": 10307,
+    "end_ms": 10457
+  },
+  {
+    "word": "years",
+    "char_offset": 137,
+    "start_ms": 10538,
+    "end_ms": 10913
+  },
+  {
+    "word": "old,",
+    "char_offset": 143,
+    "start_ms": 10999,
+    "end_ms": 11299
+  },
+  {
+    "word": "retired",
+    "char_offset": 148,
+    "start_ms": 11384,
+    "end_ms": 11909
+  },
+  {
+    "word": "schoolteacher",
+    "char_offset": 156,
+    "start_ms": 11999,
+    "end_ms": 12974
+  },
+  {
+    "word": "\u2014",
+    "char_offset": 170,
+    "start_ms": 13076,
+    "end_ms": 13176
+  },
+  {
+    "word": "is",
+    "char_offset": 172,
+    "start_ms": 13230,
+    "end_ms": 13380
+  },
+  {
+    "word": "found",
+    "char_offset": 175,
+    "start_ms": 13461,
+    "end_ms": 13836
+  },
+  {
+    "word": "face",
+    "char_offset": 181,
+    "start_ms": 13923,
+    "end_ms": 14223
+  },
+  {
+    "word": "down",
+    "char_offset": 186,
+    "start_ms": 14307,
+    "end_ms": 14607
+  },
+  {
+    "word": "in",
+    "char_offset": 191,
+    "start_ms": 14692,
+    "end_ms": 14842
+  },
+  {
+    "word": "her",
+    "char_offset": 194,
+    "start_ms": 14923,
+    "end_ms": 15148
+  },
+  {
+    "word": "kitchen",
+    "char_offset": 198,
+    "start_ms": 15230,
+    "end_ms": 15755
+  },
+  {
+    "word": "by",
+    "char_offset": 206,
+    "start_ms": 15846,
+    "end_ms": 15996
+  },
+  {
+    "word": "her",
+    "char_offset": 209,
+    "start_ms": 16076,
+    "end_ms": 16301
+  },
+  {
+    "word": "son.",
+    "char_offset": 213,
+    "start_ms": 16384,
+    "end_ms": 16684
+  },
+  {
+    "word": "He'd",
+    "char_offset": 218,
+    "start_ms": 16769,
+    "end_ms": 17069
+  },
+  {
+    "word": "come",
+    "char_offset": 223,
+    "start_ms": 17153,
+    "end_ms": 17453
+  },
+  {
+    "word": "to",
+    "char_offset": 228,
+    "start_ms": 17538,
+    "end_ms": 17688
+  },
+  {
+    "word": "drop",
+    "char_offset": 231,
+    "start_ms": 17769,
+    "end_ms": 18069
+  },
+  {
+    "word": "off",
+    "char_offset": 236,
+    "start_ms": 18153,
+    "end_ms": 18378
+  },
+  {
+    "word": "groceries.",
+    "char_offset": 240,
+    "start_ms": 18461,
+    "end_ms": 19211
+  },
+  {
+    "word": "Found",
+    "char_offset": 251,
+    "start_ms": 19307,
+    "end_ms": 19682
+  },
+  {
+    "word": "the",
+    "char_offset": 257,
+    "start_ms": 19769,
+    "end_ms": 19994
+  },
+  {
+    "word": "door",
+    "char_offset": 261,
+    "start_ms": 20076,
+    "end_ms": 20376
+  },
+  {
+    "word": "unlocked.",
+    "char_offset": 266,
+    "start_ms": 20461,
+    "end_ms": 21136
+  },
+  {
+    "word": "Found",
+    "char_offset": 276,
+    "start_ms": 21230,
+    "end_ms": 21605
+  },
+  {
+    "word": "the",
+    "char_offset": 282,
+    "start_ms": 21692,
+    "end_ms": 21917
+  },
+  {
+    "word": "dog",
+    "char_offset": 286,
+    "start_ms": 21999,
+    "end_ms": 22224
+  },
+  {
+    "word": "barking",
+    "char_offset": 290,
+    "start_ms": 22307,
+    "end_ms": 22832
+  },
+  {
+    "word": "at",
+    "char_offset": 298,
+    "start_ms": 22923,
+    "end_ms": 23073
+  },
+  {
+    "word": "nothing",
+    "char_offset": 301,
+    "start_ms": 23153,
+    "end_ms": 23678
+  },
+  {
+    "word": "in",
+    "char_offset": 309,
+    "start_ms": 23769,
+    "end_ms": 23919
+  },
+  {
+    "word": "the",
+    "char_offset": 312,
+    "start_ms": 23999,
+    "end_ms": 24224
+  },
+  {
+    "word": "hallway.",
+    "char_offset": 316,
+    "start_ms": 24307,
+    "end_ms": 24907
+  },
+  {
+    "word": "Found",
+    "char_offset": 325,
+    "start_ms": 24999,
+    "end_ms": 25374
+  },
+  {
+    "word": "her",
+    "char_offset": 331,
+    "start_ms": 25461,
+    "end_ms": 25686
+  },
+  {
+    "word": "alive.",
+    "char_offset": 335,
+    "start_ms": 25769,
+    "end_ms": 26219
+  },
+  {
+    "word": "Barely.",
+    "char_offset": 342,
+    "start_ms": 26307,
+    "end_ms": 26832
+  },
+  {
+    "word": "Her",
+    "char_offset": 350,
+    "start_ms": 26923,
+    "end_ms": 27148
+  },
+  {
+    "word": "carboxyhemoglobin",
+    "char_offset": 354,
+    "start_ms": 27230,
+    "end_ms": 28505
+  },
+  {
+    "word": "level",
+    "char_offset": 372,
+    "start_ms": 28615,
+    "end_ms": 28990
+  },
+  {
+    "word": "was",
+    "char_offset": 378,
+    "start_ms": 29076,
+    "end_ms": 29301
+  },
+  {
+    "word": "thirty-two",
+    "char_offset": 382,
+    "start_ms": 29384,
+    "end_ms": 30134
+  },
+  {
+    "word": "percent.",
+    "char_offset": 393,
+    "start_ms": 30230,
+    "end_ms": 30830
+  },
+  {
+    "word": "That's",
+    "char_offset": 402,
+    "start_ms": 30923,
+    "end_ms": 31373
+  },
+  {
+    "word": "a",
+    "char_offset": 409,
+    "start_ms": 31461,
+    "end_ms": 31561
+  },
+  {
+    "word": "number",
+    "char_offset": 411,
+    "start_ms": 31615,
+    "end_ms": 32065
+  },
+  {
+    "word": "that",
+    "char_offset": 418,
+    "start_ms": 32153,
+    "end_ms": 32453
+  },
+  {
+    "word": "means",
+    "char_offset": 423,
+    "start_ms": 32538,
+    "end_ms": 32913
+  },
+  {
+    "word": "nothing",
+    "char_offset": 429,
+    "start_ms": 32999,
+    "end_ms": 33524
+  },
+  {
+    "word": "to",
+    "char_offset": 437,
+    "start_ms": 33615,
+    "end_ms": 33765
+  },
+  {
+    "word": "most",
+    "char_offset": 440,
+    "start_ms": 33846,
+    "end_ms": 34146
+  },
+  {
+    "word": "people.",
+    "char_offset": 445,
+    "start_ms": 34230,
+    "end_ms": 34755
+  },
+  {
+    "word": "To",
+    "char_offset": 453,
+    "start_ms": 34846,
+    "end_ms": 34996
+  },
+  {
+    "word": "me,",
+    "char_offset": 456,
+    "start_ms": 35076,
+    "end_ms": 35301
+  },
+  {
+    "word": "it",
+    "char_offset": 460,
+    "start_ms": 35384,
+    "end_ms": 35534
+  },
+  {
+    "word": "means",
+    "char_offset": 463,
+    "start_ms": 35615,
+    "end_ms": 35990
+  },
+  {
+    "word": "she",
+    "char_offset": 469,
+    "start_ms": 36076,
+    "end_ms": 36301
+  },
+  {
+    "word": "was",
+    "char_offset": 473,
+    "start_ms": 36384,
+    "end_ms": 36609
+  },
+  {
+    "word": "four",
+    "char_offset": 477,
+    "start_ms": 36692,
+    "end_ms": 36992
+  },
+  {
+    "word": "hours",
+    "char_offset": 482,
+    "start_ms": 37076,
+    "end_ms": 37451
+  },
+  {
+    "word": "from",
+    "char_offset": 488,
+    "start_ms": 37538,
+    "end_ms": 37838
+  },
+  {
+    "word": "not",
+    "char_offset": 493,
+    "start_ms": 37923,
+    "end_ms": 38148
+  },
+  {
+    "word": "waking",
+    "char_offset": 497,
+    "start_ms": 38230,
+    "end_ms": 38680
+  },
+  {
+    "word": "up",
+    "char_offset": 504,
+    "start_ms": 38769,
+    "end_ms": 38919
+  },
+  {
+    "word": "at",
+    "char_offset": 507,
+    "start_ms": 38999,
+    "end_ms": 39149
+  },
+  {
+    "word": "all.",
+    "char_offset": 510,
+    "start_ms": 39230,
+    "end_ms": 39530
+  },
+  {
+    "word": "No",
+    "char_offset": 515,
+    "start_ms": 39615,
+    "end_ms": 39765
+  },
+  {
+    "word": "fire.",
+    "char_offset": 518,
+    "start_ms": 39846,
+    "end_ms": 40221
+  },
+  {
+    "word": "No",
+    "char_offset": 524,
+    "start_ms": 40307,
+    "end_ms": 40457
+  },
+  {
+    "word": "explosion.",
+    "char_offset": 527,
+    "start_ms": 40538,
+    "end_ms": 41288
+  },
+  {
+    "word": "No",
+    "char_offset": 538,
+    "start_ms": 41384,
+    "end_ms": 41534
+  },
+  {
+    "word": "smell.",
+    "char_offset": 541,
+    "start_ms": 41615,
+    "end_ms": 42065
+  },
+  {
+    "word": "Nothing",
+    "char_offset": 548,
+    "start_ms": 42153,
+    "end_ms": 42678
+  },
+  {
+    "word": "in",
+    "char_offset": 556,
+    "start_ms": 42769,
+    "end_ms": 42919
+  },
+  {
+    "word": "the",
+    "char_offset": 559,
+    "start_ms": 42999,
+    "end_ms": 43224
+  },
+  {
+    "word": "house",
+    "char_offset": 563,
+    "start_ms": 43307,
+    "end_ms": 43682
+  },
+  {
+    "word": "looked",
+    "char_offset": 569,
+    "start_ms": 43769,
+    "end_ms": 44219
+  },
+  {
+    "word": "wrong.",
+    "char_offset": 576,
+    "start_ms": 44307,
+    "end_ms": 44757
+  },
+  {
+    "word": "Nothing",
+    "char_offset": 583,
+    "start_ms": 44846,
+    "end_ms": 45371
+  },
+  {
+    "word": "announced",
+    "char_offset": 591,
+    "start_ms": 45461,
+    "end_ms": 46136
+  },
+  {
+    "word": "itself.",
+    "char_offset": 601,
+    "start_ms": 46230,
+    "end_ms": 46755
+  },
+  {
+    "word": "That's",
+    "char_offset": 609,
+    "start_ms": 46846,
+    "end_ms": 47296
+  },
+  {
+    "word": "the",
+    "char_offset": 616,
+    "start_ms": 47384,
+    "end_ms": 47609
+  },
+  {
+    "word": "thing",
+    "char_offset": 620,
+    "start_ms": 47692,
+    "end_ms": 48067
+  },
+  {
+    "word": "about",
+    "char_offset": 626,
+    "start_ms": 48153,
+    "end_ms": 48528
+  },
+  {
+    "word": "carbon",
+    "char_offset": 632,
+    "start_ms": 48615,
+    "end_ms": 49065
+  },
+  {
+    "word": "monoxide.",
+    "char_offset": 639,
+    "start_ms": 49153,
+    "end_ms": 49828
+  },
+  {
+    "word": "It",
+    "char_offset": 649,
+    "start_ms": 49922,
+    "end_ms": 50072
+  },
+  {
+    "word": "doesn't",
+    "char_offset": 652,
+    "start_ms": 50153,
+    "end_ms": 50678
+  },
+  {
+    "word": "announce",
+    "char_offset": 660,
+    "start_ms": 50769,
+    "end_ms": 51369
+  },
+  {
+    "word": "itself.",
+    "char_offset": 669,
+    "start_ms": 51461,
+    "end_ms": 51986
+  },
+  {
+    "word": "It",
+    "char_offset": 677,
+    "start_ms": 52076,
+    "end_ms": 52226
+  },
+  {
+    "word": "doesn't",
+    "char_offset": 680,
+    "start_ms": 52307,
+    "end_ms": 52832
+  },
+  {
+    "word": "ask",
+    "char_offset": 688,
+    "start_ms": 52922,
+    "end_ms": 53147
+  },
+  {
+    "word": "permission.",
+    "char_offset": 692,
+    "start_ms": 53230,
+    "end_ms": 54055
+  },
+  {
+    "word": "It",
+    "char_offset": 704,
+    "start_ms": 54153,
+    "end_ms": 54303
+  },
+  {
+    "word": "just",
+    "char_offset": 707,
+    "start_ms": 54384,
+    "end_ms": 54684
+  },
+  {
+    "word": "comes",
+    "char_offset": 712,
+    "start_ms": 54769,
+    "end_ms": 55144
+  },
+  {
+    "word": "in,",
+    "char_offset": 718,
+    "start_ms": 55230,
+    "end_ms": 55455
+  },
+  {
+    "word": "sits",
+    "char_offset": 722,
+    "start_ms": 55538,
+    "end_ms": 55838
+  },
+  {
+    "word": "down,",
+    "char_offset": 727,
+    "start_ms": 55922,
+    "end_ms": 56297
+  },
+  {
+    "word": "and",
+    "char_offset": 733,
+    "start_ms": 56384,
+    "end_ms": 56609
+  },
+  {
+    "word": "starts",
+    "char_offset": 737,
+    "start_ms": 56692,
+    "end_ms": 57142
+  },
+  {
+    "word": "doing",
+    "char_offset": 744,
+    "start_ms": 57230,
+    "end_ms": 57605
+  },
+  {
+    "word": "its",
+    "char_offset": 750,
+    "start_ms": 57692,
+    "end_ms": 57917
+  },
+  {
+    "word": "work",
+    "char_offset": 754,
+    "start_ms": 57999,
+    "end_ms": 58299
+  },
+  {
+    "word": "\u2014",
+    "char_offset": 759,
+    "start_ms": 58384,
+    "end_ms": 58484
+  },
+  {
+    "word": "quiet,",
+    "char_offset": 761,
+    "start_ms": 58538,
+    "end_ms": 58988
+  },
+  {
+    "word": "patient,",
+    "char_offset": 768,
+    "start_ms": 59076,
+    "end_ms": 59676
+  },
+  {
+    "word": "invisible.",
+    "char_offset": 777,
+    "start_ms": 59769,
+    "end_ms": 60519
+  },
+  {
+    "word": "My",
+    "char_offset": 788,
+    "start_ms": 60615,
+    "end_ms": 60765
+  },
+  {
+    "word": "name",
+    "char_offset": 791,
+    "start_ms": 60846,
+    "end_ms": 61146
+  },
+  {
+    "word": "is",
+    "char_offset": 796,
+    "start_ms": 61230,
+    "end_ms": 61380
+  },
+  {
+    "word": "Ray",
+    "char_offset": 799,
+    "start_ms": 61461,
+    "end_ms": 61686
+  },
+  {
+    "word": "Colt.",
+    "char_offset": 803,
+    "start_ms": 61769,
+    "end_ms": 62144
+  },
+  {
+    "word": "I've",
+    "char_offset": 809,
+    "start_ms": 62230,
+    "end_ms": 62530
+  },
+  {
+    "word": "been",
+    "char_offset": 814,
+    "start_ms": 62615,
+    "end_ms": 62915
+  },
+  {
+    "word": "investigating",
+    "char_offset": 819,
+    "start_ms": 62999,
+    "end_ms": 63974
+  },
+  {
+    "word": "gas",
+    "char_offset": 833,
+    "start_ms": 64076,
+    "end_ms": 64301
+  },
+  {
+    "word": "incidents",
+    "char_offset": 837,
+    "start_ms": 64384,
+    "end_ms": 65059
+  },
+  {
+    "word": "for",
+    "char_offset": 847,
+    "start_ms": 65153,
+    "end_ms": 65378
+  },
+  {
+    "word": "eleven",
+    "char_offset": 851,
+    "start_ms": 65461,
+    "end_ms": 65911
+  },
+  {
+    "word": "years",
+    "char_offset": 858,
+    "start_ms": 65999,
+    "end_ms": 66374
+  },
+  {
+    "word": "\u2014",
+    "char_offset": 864,
+    "start_ms": 66461,
+    "end_ms": 66561
+  },
+  {
+    "word": "not",
+    "char_offset": 866,
+    "start_ms": 66615,
+    "end_ms": 66840
+  },
+  {
+    "word": "as",
+    "char_offset": 870,
+    "start_ms": 66922,
+    "end_ms": 67072
+  },
+  {
+    "word": "a",
+    "char_offset": 873,
+    "start_ms": 67153,
+    "end_ms": 67253
+  },
+  {
+    "word": "firefighter,",
+    "char_offset": 875,
+    "start_ms": 67307,
+    "end_ms": 68207
+  },
+  {
+    "word": "not",
+    "char_offset": 888,
+    "start_ms": 68307,
+    "end_ms": 68532
+  },
+  {
+    "word": "as",
+    "char_offset": 892,
+    "start_ms": 68615,
+    "end_ms": 68765
+  },
+  {
+    "word": "an",
+    "char_offset": 895,
+    "start_ms": 68846,
+    "end_ms": 68996
+  },
+  {
+    "word": "inspector.",
+    "char_offset": 898,
+    "start_ms": 69076,
+    "end_ms": 69826
+  },
+  {
+    "word": "I",
+    "char_offset": 909,
+    "start_ms": 69922,
+    "end_ms": 70022
+  },
+  {
+    "word": "work",
+    "char_offset": 911,
+    "start_ms": 70076,
+    "end_ms": 70376
+  },
+  {
+    "word": "insurance.",
+    "char_offset": 916,
+    "start_ms": 70461,
+    "end_ms": 71211
+  },
+  {
+    "word": "I",
+    "char_offset": 927,
+    "start_ms": 71307,
+    "end_ms": 71407
+  },
+  {
+    "word": "follow",
+    "char_offset": 929,
+    "start_ms": 71461,
+    "end_ms": 71911
+  },
+  {
+    "word": "the",
+    "char_offset": 936,
+    "start_ms": 71999,
+    "end_ms": 72224
+  },
+  {
+    "word": "money.",
+    "char_offset": 940,
+    "start_ms": 72307,
+    "end_ms": 72757
+  },
+  {
+    "word": "And",
+    "char_offset": 947,
+    "start_ms": 72846,
+    "end_ms": 73071
+  },
+  {
+    "word": "the",
+    "char_offset": 951,
+    "start_ms": 73153,
+    "end_ms": 73378
+  },
+  {
+    "word": "money,",
+    "char_offset": 955,
+    "start_ms": 73461,
+    "end_ms": 73911
+  },
+  {
+    "word": "in",
+    "char_offset": 962,
+    "start_ms": 73999,
+    "end_ms": 74149
+  },
+  {
+    "word": "this",
+    "char_offset": 965,
+    "start_ms": 74230,
+    "end_ms": 74530
+  },
+  {
+    "word": "business,",
+    "char_offset": 970,
+    "start_ms": 74615,
+    "end_ms": 75290
+  },
+  {
+    "word": "always",
+    "char_offset": 980,
+    "start_ms": 75384,
+    "end_ms": 75834
+  },
+  {
+    "word": "leads",
+    "char_offset": 987,
+    "start_ms": 75922,
+    "end_ms": 76297
+  },
+  {
+    "word": "back",
+    "char_offset": 993,
+    "start_ms": 76384,
+    "end_ms": 76684
+  },
+  {
+    "word": "to",
+    "char_offset": 998,
+    "start_ms": 76769,
+    "end_ms": 76919
+  },
+  {
+    "word": "the",
+    "char_offset": 1001,
+    "start_ms": 76999,
+    "end_ms": 77224
+  },
+  {
+    "word": "same",
+    "char_offset": 1005,
+    "start_ms": 77307,
+    "end_ms": 77607
+  },
+  {
+    "word": "place:",
+    "char_offset": 1010,
+    "start_ms": 77692,
+    "end_ms": 78142
+  },
+  {
+    "word": "a",
+    "char_offset": 1017,
+    "start_ms": 78230,
+    "end_ms": 78330
+  },
+  {
+    "word": "piece",
+    "char_offset": 1019,
+    "start_ms": 78384,
+    "end_ms": 78759
+  },
+  {
+    "word": "of",
+    "char_offset": 1025,
+    "start_ms": 78846,
+    "end_ms": 78996
+  },
+  {
+    "word": "equipment",
+    "char_offset": 1028,
+    "start_ms": 79076,
+    "end_ms": 79751
+  },
+  {
+    "word": "that",
+    "char_offset": 1038,
+    "start_ms": 79846,
+    "end_ms": 80146
+  },
+  {
+    "word": "failed,",
+    "char_offset": 1043,
+    "start_ms": 80230,
+    "end_ms": 80755
+  },
+  {
+    "word": "a",
+    "char_offset": 1051,
+    "start_ms": 80846,
+    "end_ms": 80946
+  },
+  {
+    "word": "procedure",
+    "char_offset": 1053,
+    "start_ms": 80999,
+    "end_ms": 81674
+  },
+  {
+    "word": "that",
+    "char_offset": 1063,
+    "start_ms": 81769,
+    "end_ms": 82069
+  },
+  {
+    "word": "was",
+    "char_offset": 1068,
+    "start_ms": 82153,
+    "end_ms": 82378
+  },
+  {
+    "word": "skipped,",
+    "char_offset": 1072,
+    "start_ms": 82461,
+    "end_ms": 83061
+  },
+  {
+    "word": "or",
+    "char_offset": 1081,
+    "start_ms": 83153,
+    "end_ms": 83303
+  },
+  {
+    "word": "a",
+    "char_offset": 1084,
+    "start_ms": 83384,
+    "end_ms": 83484
+  },
+  {
+    "word": "technician",
+    "char_offset": 1086,
+    "start_ms": 83538,
+    "end_ms": 84288
+  },
+  {
+    "word": "who",
+    "char_offset": 1097,
+    "start_ms": 84384,
+    "end_ms": 84609
+  },
+  {
+    "word": "didn't",
+    "char_offset": 1101,
+    "start_ms": 84692,
+    "end_ms": 85142
+  },
+  {
+    "word": "know",
+    "char_offset": 1108,
+    "start_ms": 85230,
+    "end_ms": 85530
+  },
+  {
+    "word": "what",
+    "char_offset": 1113,
+    "start_ms": 85615,
+    "end_ms": 85915
+  },
+  {
+    "word": "he",
+    "char_offset": 1118,
+    "start_ms": 85999,
+    "end_ms": 86149
+  },
+  {
+    "word": "was",
+    "char_offset": 1121,
+    "start_ms": 86230,
+    "end_ms": 86455
+  },
+  {
+    "word": "looking",
+    "char_offset": 1125,
+    "start_ms": 86538,
+    "end_ms": 87063
+  },
+  {
+    "word": "at.",
+    "char_offset": 1133,
+    "start_ms": 87153,
+    "end_ms": 87378
+  },
+  {
+    "word": "Sometimes",
+    "char_offset": 1137,
+    "start_ms": 87461,
+    "end_ms": 88136
+  },
+  {
+    "word": "all",
+    "char_offset": 1147,
+    "start_ms": 88230,
+    "end_ms": 88455
+  },
+  {
+    "word": "three.",
+    "char_offset": 1151,
+    "start_ms": 88538,
+    "end_ms": 88988
+  },
+  {
+    "word": "This",
+    "char_offset": 1158,
+    "start_ms": 89076,
+    "end_ms": 89376
+  },
+  {
+    "word": "is",
+    "char_offset": 1163,
+    "start_ms": 89461,
+    "end_ms": 89611
+  },
+  {
+    "word": "The",
+    "char_offset": 1166,
+    "start_ms": 89692,
+    "end_ms": 89917
+  },
+  {
+    "word": "Gas",
+    "char_offset": 1170,
+    "start_ms": 89999,
+    "end_ms": 90224
+  },
+  {
+    "word": "Files.",
+    "char_offset": 1174,
+    "start_ms": 90307,
+    "end_ms": 90757
+  },
+  {
+    "word": "And",
+    "char_offset": 1181,
+    "start_ms": 90845,
+    "end_ms": 91070
+  },
+  {
+    "word": "this",
+    "char_offset": 1185,
+    "start_ms": 91153,
+    "end_ms": 91453
+  },
+  {
+    "word": "is",
+    "char_offset": 1190,
+    "start_ms": 91538,
+    "end_ms": 91688
+  },
+  {
+    "word": "the",
+    "char_offset": 1193,
+    "start_ms": 91769,
+    "end_ms": 91994
+  },
+  {
+    "word": "case",
+    "char_offset": 1197,
+    "start_ms": 92076,
+    "end_ms": 92376
+  },
+  {
+    "word": "of",
+    "char_offset": 1202,
+    "start_ms": 92461,
+    "end_ms": 92611
+  },
+  {
+    "word": "Patricia",
+    "char_offset": 1205,
+    "start_ms": 92692,
+    "end_ms": 93292
+  },
+  {
+    "word": "Sohn.",
+    "char_offset": 1214,
+    "start_ms": 93384,
+    "end_ms": 93759
+  },
+  {
+    "word": "The",
+    "char_offset": 1220,
+    "start_ms": 93845,
+    "end_ms": 94070
+  },
+  {
+    "word": "house",
+    "char_offset": 1224,
+    "start_ms": 94153,
+    "end_ms": 94528
+  },
+  {
+    "word": "is",
+    "char_offset": 1230,
+    "start_ms": 94615,
+    "end_ms": 94765
+  },
+  {
+    "word": "a",
+    "char_offset": 1233,
+    "start_ms": 94845,
+    "end_ms": 94945
+  },
+  {
+    "word": "1960s",
+    "char_offset": 1235,
+    "start_ms": 94999,
+    "end_ms": 95374
+  },
+  {
+    "word": "split-level",
+    "char_offset": 1241,
+    "start_ms": 95461,
+    "end_ms": 96286
+  },
+  {
+    "word": "in",
+    "char_offset": 1253,
+    "start_ms": 96384,
+    "end_ms": 96534
+  },
+  {
+    "word": "a",
+    "char_offset": 1256,
+    "start_ms": 96615,
+    "end_ms": 96715
+  },
+  {
+    "word": "quiet",
+    "char_offset": 1258,
+    "start_ms": 96769,
+    "end_ms": 97144
+  },
+  {
+    "word": "neighbourhood",
+    "char_offset": 1264,
+    "start_ms": 97230,
+    "end_ms": 98205
+  },
+  {
+    "word": "outside",
+    "char_offset": 1278,
+    "start_ms": 98307,
+    "end_ms": 98832
+  },
+  {
+    "word": "Burlington.",
+    "char_offset": 1286,
+    "start_ms": 98922,
+    "end_ms": 99747
+  },
+  {
+    "word": "Aluminum",
+    "char_offset": 1298,
+    "start_ms": 99845,
+    "end_ms": 100445
+  },
+  {
+    "word": "siding.",
+    "char_offset": 1307,
+    "start_ms": 100538,
+    "end_ms": 101063
+  },
+  {
+    "word": "Single-car",
+    "char_offset": 1315,
+    "start_ms": 101153,
+    "end_ms": 101903
+  },
+  {
+    "word": "garage.",
+    "char_offset": 1326,
+    "start_ms": 101999,
+    "end_ms": 102524
+  },
+  {
+    "word": "The",
+    "char_offset": 1334,
+    "start_ms": 102615,
+    "end_ms": 102840
+  },
+  {
+    "word": "kind",
+    "char_offset": 1338,
+    "start_ms": 102922,
+    "end_ms": 103222
+  },
+  {
+    "word": "of",
+    "char_offset": 1343,
+    "start_ms": 103307,
+    "end_ms": 103457
+  },
+  {
+    "word": "house",
+    "char_offset": 1346,
+    "start_ms": 103538,
+    "end_ms": 103913
+  },
+  {
+    "word": "that's",
+    "char_offset": 1352,
+    "start_ms": 103999,
+    "end_ms": 104449
+  },
+  {
+    "word": "been",
+    "char_offset": 1359,
+    "start_ms": 104538,
+    "end_ms": 104838
+  },
+  {
+    "word": "updated",
+    "char_offset": 1364,
+    "start_ms": 104922,
+    "end_ms": 105447
+  },
+  {
+    "word": "just",
+    "char_offset": 1372,
+    "start_ms": 105538,
+    "end_ms": 105838
+  },
+  {
+    "word": "enough",
+    "char_offset": 1377,
+    "start_ms": 105922,
+    "end_ms": 106372
+  },
+  {
+    "word": "that",
+    "char_offset": 1384,
+    "start_ms": 106461,
+    "end_ms": 106761
+  },
+  {
+    "word": "nobody",
+    "char_offset": 1389,
+    "start_ms": 106845,
+    "end_ms": 107295
+  },
+  {
+    "word": "ever",
+    "char_offset": 1396,
+    "start_ms": 107384,
+    "end_ms": 107684
+  },
+  {
+    "word": "questions",
+    "char_offset": 1401,
+    "start_ms": 107769,
+    "end_ms": 108444
+  },
+  {
+    "word": "it.",
+    "char_offset": 1411,
+    "start_ms": 108538,
+    "end_ms": 108763
+  },
+  {
+    "word": "The",
+    "char_offset": 1415,
+    "start_ms": 108845,
+    "end_ms": 109070
+  },
+  {
+    "word": "furnace",
+    "char_offset": 1419,
+    "start_ms": 109153,
+    "end_ms": 109678
+  },
+  {
+    "word": "is",
+    "char_offset": 1427,
+    "start_ms": 109769,
+    "end_ms": 109919
+  },
+  {
+    "word": "in",
+    "char_offset": 1430,
+    "start_ms": 109999,
+    "end_ms": 110149
+  },
+  {
+    "word": "the",
+    "char_offset": 1433,
+    "start_ms": 110230,
+    "end_ms": 110455
+  },
+  {
+    "word": "utility",
+    "char_offset": 1437,
+    "start_ms": 110538,
+    "end_ms": 111063
+  },
+  {
+    "word": "room",
+    "char_offset": 1445,
+    "start_ms": 111153,
+    "end_ms": 111453
+  },
+  {
+    "word": "off",
+    "char_offset": 1450,
+    "start_ms": 111538,
+    "end_ms": 111763
+  },
+  {
+    "word": "the",
+    "char_offset": 1454,
+    "start_ms": 111845,
+    "end_ms": 112070
+  },
+  {
+    "word": "kitchen",
+    "char_offset": 1458,
+    "start_ms": 112153,
+    "end_ms": 112678
+  },
+  {
+    "word": "\u2014",
+    "char_offset": 1466,
+    "start_ms": 112769,
+    "end_ms": 112869
+  },
+  {
+    "word": "a",
+    "char_offset": 1468,
+    "start_ms": 112922,
+    "end_ms": 113022
+  },
+  {
+    "word": "mid-efficiency",
+    "char_offset": 1470,
+    "start_ms": 113076,
+    "end_ms": 114126
+  },
+  {
+    "word": "natural",
+    "char_offset": 1485,
+    "start_ms": 114230,
+    "end_ms": 114755
+  },
+  {
+    "word": "gas",
+    "char_offset": 1493,
+    "start_ms": 114845,
+    "end_ms": 115070
+  },
+  {
+    "word": "unit,",
+    "char_offset": 1497,
+    "start_ms": 115153,
+    "end_ms": 115528
+  },
+  {
+    "word": "installed",
+    "char_offset": 1503,
+    "start_ms": 115615,
+    "end_ms": 116290
+  },
+  {
+    "word": "in",
+    "char_offset": 1513,
+    "start_ms": 116384,
+    "end_ms": 116534
+  },
+  {
+    "word": "2009.",
+    "char_offset": 1516,
+    "start_ms": 116615,
+    "end_ms": 116990
+  },
+  {
+    "word": "Serviced,",
+    "char_offset": 1522,
+    "start_ms": 117076,
+    "end_ms": 117751
+  },
+  {
+    "word": "according",
+    "char_offset": 1532,
+    "start_ms": 117845,
+    "end_ms": 118520
+  },
+  {
+    "word": "to",
+    "char_offset": 1542,
+    "start_ms": 118615,
+    "end_ms": 118765
+  },
+  {
+    "word": "the",
+    "char_offset": 1545,
+    "start_ms": 118845,
+    "end_ms": 119070
+  },
+  {
+    "word": "records",
+    "char_offset": 1549,
+    "start_ms": 119153,
+    "end_ms": 119678
+  },
+  {
+    "word": "I",
+    "char_offset": 1557,
+    "start_ms": 119769,
+    "end_ms": 119869
+  },
+  {
+    "word": "pull,",
+    "char_offset": 1559,
+    "start_ms": 119922,
+    "end_ms": 120297
+  },
+  {
+    "word": "by",
+    "char_offset": 1565,
+    "start_ms": 120384,
+    "end_ms": 120534
+  },
+  {
+    "word": "a",
+    "char_offset": 1568,
+    "start_ms": 120615,
+    "end_ms": 120715
+  },
+  {
+    "word": "licensed",
+    "char_offset": 1570,
+    "start_ms": 120769,
+    "end_ms": 121369
+  },
+  {
+    "word": "gas",
+    "char_offset": 1579,
+    "start_ms": 121461,
+    "end_ms": 121686
+  },
+  {
+    "word": "technician",
+    "char_offset": 1583,
+    "start_ms": 121769,
+    "end_ms": 122519
+  },
+  {
+    "word": "fourteen",
+    "char_offset": 1594,
+    "start_ms": 122615,
+    "end_ms": 123215
+  },
+  {
+    "word": "months",
+    "char_offset": 1603,
+    "start_ms": 123307,
+    "end_ms": 123757
+  },
+  {
+    "word": "prior.",
+    "char_offset": 1610,
+    "start_ms": 123845,
+    "end_ms": 124295
+  },
+  {
+    "word": "Clean",
+    "char_offset": 1617,
+    "start_ms": 124384,
+    "end_ms": 124759
+  },
+  {
+    "word": "bill",
+    "char_offset": 1623,
+    "start_ms": 124845,
+    "end_ms": 125145
+  },
+  {
+    "word": "of",
+    "char_offset": 1628,
+    "start_ms": 125230,
+    "end_ms": 125380
+  },
+  {
+    "word": "health.",
+    "char_offset": 1631,
+    "start_ms": 125461,
+    "end_ms": 125986
+  },
+  {
+    "word": "So",
+    "char_offset": 1639,
+    "start_ms": 126076,
+    "end_ms": 126226
+  },
+  {
+    "word": "what",
+    "char_offset": 1642,
+    "start_ms": 126307,
+    "end_ms": 126607
+  },
+  {
+    "word": "went",
+    "char_offset": 1647,
+    "start_ms": 126692,
+    "end_ms": 126992
+  },
+  {
+    "word": "wrong?",
+    "char_offset": 1652,
+    "start_ms": 127076,
+    "end_ms": 127526
+  },
+  {
+    "word": "The",
+    "char_offset": 1659,
+    "start_ms": 127615,
+    "end_ms": 127840
+  },
+  {
+    "word": "answer",
+    "char_offset": 1663,
+    "start_ms": 127922,
+    "end_ms": 128372
+  },
+  {
+    "word": "starts",
+    "char_offset": 1670,
+    "start_ms": 128461,
+    "end_ms": 128911
+  },
+  {
+    "word": "in",
+    "char_offset": 1677,
+    "start_ms": 128999,
+    "end_ms": 129149
+  },
+  {
+    "word": "the",
+    "char_offset": 1680,
+    "start_ms": 129230,
+    "end_ms": 129455
+  },
+  {
+    "word": "flue",
+    "char_offset": 1684,
+    "start_ms": 129538,
+    "end_ms": 129838
+  },
+  {
+    "word": "\u2014",
+    "char_offset": 1689,
+    "start_ms": 129922,
+    "end_ms": 130022
+  },
+  {
+    "word": "the",
+    "char_offset": 1691,
+    "start_ms": 130076,
+    "end_ms": 130301
+  },
+  {
+    "word": "exhaust",
+    "char_offset": 1695,
+    "start_ms": 130384,
+    "end_ms": 130909
+  },
+  {
+    "word": "vent",
+    "char_offset": 1703,
+    "start_ms": 130999,
+    "end_ms": 131299
+  },
+  {
+    "word": "that",
+    "char_offset": 1708,
+    "start_ms": 131384,
+    "end_ms": 131684
+  },
+  {
+    "word": "carries",
+    "char_offset": 1713,
+    "start_ms": 131769,
+    "end_ms": 132294
+  },
+  {
+    "word": "combustion",
+    "char_offset": 1721,
+    "start_ms": 132384,
+    "end_ms": 133134
+  },
+  {
+    "word": "gases",
+    "char_offset": 1732,
+    "start_ms": 133230,
+    "end_ms": 133605
+  },
+  {
+    "word": "out",
+    "char_offset": 1738,
+    "start_ms": 133692,
+    "end_ms": 133917
+  },
+  {
+    "word": "of",
+    "char_offset": 1742,
+    "start_ms": 133999,
+    "end_ms": 134149
+  },
+  {
+    "word": "the",
+    "char_offset": 1745,
+    "start_ms": 134230,
+    "end_ms": 134455
+  },
+  {
+    "word": "house.",
+    "char_offset": 1749,
+    "start_ms": 134538,
+    "end_ms": 134988
+  },
+  {
+    "word": "In",
+    "char_offset": 1756,
+    "start_ms": 135076,
+    "end_ms": 135226
+  },
+  {
+    "word": "a",
+    "char_offset": 1759,
+    "start_ms": 135307,
+    "end_ms": 135407
+  },
+  {
+    "word": "properly",
+    "char_offset": 1761,
+    "start_ms": 135461,
+    "end_ms": 136061
+  },
+  {
+    "word": "functioning",
+    "char_offset": 1770,
+    "start_ms": 136153,
+    "end_ms": 136978
+  },
+  {
+    "word": "furnace,",
+    "char_offset": 1782,
+    "start_ms": 137076,
+    "end_ms": 137676
+  },
+  {
+    "word": "those",
+    "char_offset": 1791,
+    "start_ms": 137768,
+    "end_ms": 138143
+  },
+  {
+    "word": "gases",
+    "char_offset": 1797,
+    "start_ms": 138230,
+    "end_ms": 138605
+  },
+  {
+    "word": "travel",
+    "char_offset": 1803,
+    "start_ms": 138692,
+    "end_ms": 139142
+  },
+  {
+    "word": "up",
+    "char_offset": 1810,
+    "start_ms": 139230,
+    "end_ms": 139380
+  },
+  {
+    "word": "and",
+    "char_offset": 1813,
+    "start_ms": 139461,
+    "end_ms": 139686
+  },
+  {
+    "word": "out.",
+    "char_offset": 1817,
+    "start_ms": 139768,
+    "end_ms": 140068
+  },
+  {
+    "word": "Carbon",
+    "char_offset": 1822,
+    "start_ms": 140153,
+    "end_ms": 140603
+  },
+  {
+    "word": "monoxide,",
+    "char_offset": 1829,
+    "start_ms": 140692,
+    "end_ms": 141367
+  },
+  {
+    "word": "nitrogen",
+    "char_offset": 1839,
+    "start_ms": 141461,
+    "end_ms": 142061
+  },
+  {
+    "word": "dioxide,",
+    "char_offset": 1848,
+    "start_ms": 142153,
+    "end_ms": 142753
+  },
+  {
+    "word": "water",
+    "char_offset": 1857,
+    "start_ms": 142845,
+    "end_ms": 143220
+  },
+  {
+    "word": "vapor",
+    "char_offset": 1863,
+    "start_ms": 143307,
+    "end_ms": 143682
+  },
+  {
+    "word": "\u2014",
+    "char_offset": 1869,
+    "start_ms": 143768,
+    "end_ms": 143868
+  },
+  {
+    "word": "all",
+    "char_offset": 1871,
+    "start_ms": 143922,
+    "end_ms": 144147
+  },
+  {
+    "word": "of",
+    "char_offset": 1875,
+    "start_ms": 144230,
+    "end_ms": 144380
+  },
+  {
+    "word": "it",
+    "char_offset": 1878,
+    "start_ms": 144461,
+    "end_ms": 144611
+  },
+  {
+    "word": "exits",
+    "char_offset": 1881,
+    "start_ms": 144692,
+    "end_ms": 145067
+  },
+  {
+    "word": "the",
+    "char_offset": 1887,
+    "start_ms": 145153,
+    "end_ms": 145378
+  },
+  {
+    "word": "building.",
+    "char_offset": 1891,
+    "start_ms": 145461,
+    "end_ms": 146136
+  },
+  {
+    "word": "That's",
+    "char_offset": 1901,
+    "start_ms": 146230,
+    "end_ms": 146680
+  },
+  {
+    "word": "the",
+    "char_offset": 1908,
+    "start_ms": 146768,
+    "end_ms": 146993
+  },
+  {
+    "word": "deal.",
+    "char_offset": 1912,
+    "start_ms": 147076,
+    "end_ms": 147451
+  },
+  {
+    "word": "That's",
+    "char_offset": 1918,
+    "start_ms": 147538,
+    "end_ms": 147988
+  },
+  {
+    "word": "the",
+    "char_offset": 1925,
+    "start_ms": 148076,
+    "end_ms": 148301
+  },
+  {
+    "word": "design.",
+    "char_offset": 1929,
+    "start_ms": 148384,
+    "end_ms": 148909
+  },
+  {
+    "word": "But",
+    "char_offset": 1937,
+    "start_ms": 148999,
+    "end_ms": 149224
+  },
+  {
+    "word": "somewhere",
+    "char_offset": 1941,
+    "start_ms": 149307,
+    "end_ms": 149982
+  },
+  {
+    "word": "between",
+    "char_offset": 1951,
+    "start_ms": 150076,
+    "end_ms": 150601
+  },
+  {
+    "word": "the",
+    "char_offset": 1959,
+    "start_ms": 150692,
+    "end_ms": 150917
+  },
+  {
+    "word": "furnace",
+    "char_offset": 1963,
+    "start_ms": 150999,
+    "end_ms": 151524
+  },
+  {
+    "word": "and",
+    "char_offset": 1971,
+    "start_ms": 151615,
+    "end_ms": 151840
+  },
+  {
+    "word": "the",
+    "char_offset": 1975,
+    "start_ms": 151922,
+    "end_ms": 152147
+  },
+  {
+    "word": "exterior",
+    "char_offset": 1979,
+    "start_ms": 152230,
+    "end_ms": 152830
+  },
+  {
+    "word": "vent",
+    "char_offset": 1988,
+    "start_ms": 152922,
+    "end_ms": 153222
+  },
+  {
+    "word": "cap,",
+    "char_offset": 1993,
+    "start_ms": 153307,
+    "end_ms": 153607
+  },
+  {
+    "word": "something",
+    "char_offset": 1998,
+    "start_ms": 153692,
+    "end_ms": 154367
+  },
+  {
+    "word": "had",
+    "char_offset": 2008,
+    "start_ms": 154461,
+    "end_ms": 154686
+  },
+  {
+    "word": "partially",
+    "char_offset": 2012,
+    "start_ms": 154768,
+    "end_ms": 155443
+  },
+  {
+    "word": "collapsed.",
+    "char_offset": 2022,
+    "start_ms": 155538,
+    "end_ms": 156288
+  },
+  {
+    "word": "Not",
+    "char_offset": 2033,
+    "start_ms": 156384,
+    "end_ms": 156609
+  },
+  {
+    "word": "fully",
+    "char_offset": 2037,
+    "start_ms": 156692,
+    "end_ms": 157067
+  },
+  {
+    "word": "blocked.",
+    "char_offset": 2043,
+    "start_ms": 157153,
+    "end_ms": 157753
+  },
+  {
+    "word": "Partially.",
+    "char_offset": 2052,
+    "start_ms": 157845,
+    "end_ms": 158595
+  },
+  {
+    "word": "And",
+    "char_offset": 2063,
+    "start_ms": 158692,
+    "end_ms": 158917
+  },
+  {
+    "word": "that",
+    "char_offset": 2067,
+    "start_ms": 158999,
+    "end_ms": 159299
+  },
+  {
+    "word": "distinction",
+    "char_offset": 2072,
+    "start_ms": 159384,
+    "end_ms": 160209
+  },
+  {
+    "word": "matters",
+    "char_offset": 2084,
+    "start_ms": 160307,
+    "end_ms": 160832
+  },
+  {
+    "word": "more",
+    "char_offset": 2092,
+    "start_ms": 160922,
+    "end_ms": 161222
+  },
+  {
+    "word": "than",
+    "char_offset": 2097,
+    "start_ms": 161307,
+    "end_ms": 161607
+  },
+  {
+    "word": "most",
+    "char_offset": 2102,
+    "start_ms": 161692,
+    "end_ms": 161992
+  },
+  {
+    "word": "people",
+    "char_offset": 2107,
+    "start_ms": 162076,
+    "end_ms": 162526
+  },
+  {
+    "word": "realize.",
+    "char_offset": 2114,
+    "start_ms": 162615,
+    "end_ms": 163215
+  },
+  {
+    "word": "A",
+    "char_offset": 2123,
+    "start_ms": 163307,
+    "end_ms": 163407
+  },
+  {
+    "word": "full",
+    "char_offset": 2125,
+    "start_ms": 163461,
+    "end_ms": 163761
+  },
+  {
+    "word": "blockage",
+    "char_offset": 2130,
+    "start_ms": 163845,
+    "end_ms": 164445
+  },
+  {
+    "word": "trips",
+    "char_offset": 2139,
+    "start_ms": 164538,
+    "end_ms": 164913
+  },
+  {
+    "word": "the",
+    "char_offset": 2145,
+    "start_ms": 164999,
+    "end_ms": 165224
+  },
+  {
+    "word": "high-limit",
+    "char_offset": 2149,
+    "start_ms": 165307,
+    "end_ms": 166057
+  },
+  {
+    "word": "switch.",
+    "char_offset": 2160,
+    "start_ms": 166153,
+    "end_ms": 166678
+  },
+  {
+    "word": "The",
+    "char_offset": 2168,
+    "start_ms": 166768,
+    "end_ms": 166993
+  },
+  {
+    "word": "furnace",
+    "char_offset": 2172,
+    "start_ms": 167076,
+    "end_ms": 167601
+  },
+  {
+    "word": "shuts",
+    "char_offset": 2180,
+    "start_ms": 167692,
+    "end_ms": 168067
+  },
+  {
+    "word": "off.",
+    "char_offset": 2186,
+    "start_ms": 168153,
+    "end_ms": 168453
+  },
+  {
+    "word": "You",
+    "char_offset": 2191,
+    "start_ms": 168538,
+    "end_ms": 168763
+  },
+  {
+    "word": "call",
+    "char_offset": 2195,
+    "start_ms": 168845,
+    "end_ms": 169145
+  },
+  {
+    "word": "a",
+    "char_offset": 2200,
+    "start_ms": 169230,
+    "end_ms": 169330
+  },
+  {
+    "word": "technician.",
+    "char_offset": 2202,
+    "start_ms": 169384,
+    "end_ms": 170209
+  },
+  {
+    "word": "Crisis",
+    "char_offset": 2214,
+    "start_ms": 170307,
+    "end_ms": 170757
+  },
+  {
+    "word": "averted.",
+    "char_offset": 2221,
+    "start_ms": 170845,
+    "end_ms": 171445
+  },
+  {
+    "word": "A",
+    "char_offset": 2230,
+    "start_ms": 171538,
+    "end_ms": 171638
+  },
+  {
+    "word": "partial",
+    "char_offset": 2232,
+    "start_ms": 171692,
+    "end_ms": 172217
+  },
+  {
+    "word": "blockage?",
+    "char_offset": 2240,
+    "start_ms": 172307,
+    "end_ms": 172982
+  },
+  {
+    "word": "The",
+    "char_offset": 2250,
+    "start_ms": 173076,
+    "end_ms": 173301
+  },
+  {
+    "word": "furnace",
+    "char_offset": 2254,
+    "start_ms": 173384,
+    "end_ms": 173909
+  },
+  {
+    "word": "keeps",
+    "char_offset": 2262,
+    "start_ms": 173999,
+    "end_ms": 174374
+  },
+  {
+    "word": "running.",
+    "char_offset": 2268,
+    "start_ms": 174461,
+    "end_ms": 175061
+  },
+  {
+    "word": "It",
+    "char_offset": 2277,
+    "start_ms": 175153,
+    "end_ms": 175303
+  },
+  {
+    "word": "keeps",
+    "char_offset": 2280,
+    "start_ms": 175384,
+    "end_ms": 175759
+  },
+  {
+    "word": "burning.",
+    "char_offset": 2286,
+    "start_ms": 175845,
+    "end_ms": 176445
+  },
+  {
+    "word": "It",
+    "char_offset": 2295,
+    "start_ms": 176538,
+    "end_ms": 176688
+  },
+  {
+    "word": "just",
+    "char_offset": 2298,
+    "start_ms": 176768,
+    "end_ms": 177068
+  },
+  {
+    "word": "can't",
+    "char_offset": 2303,
+    "start_ms": 177153,
+    "end_ms": 177528
+  },
+  {
+    "word": "vent",
+    "char_offset": 2309,
+    "start_ms": 177615,
+    "end_ms": 177915
+  },
+  {
+    "word": "properly.",
+    "char_offset": 2314,
+    "start_ms": 177999,
+    "end_ms": 178674
+  },
+  {
+    "word": "So",
+    "char_offset": 2324,
+    "start_ms": 178768,
+    "end_ms": 178918
+  },
+  {
+    "word": "the",
+    "char_offset": 2327,
+    "start_ms": 178999,
+    "end_ms": 179224
+  },
+  {
+    "word": "combustion",
+    "char_offset": 2331,
+    "start_ms": 179307,
+    "end_ms": 180057
+  },
+  {
+    "word": "gases",
+    "char_offset": 2342,
+    "start_ms": 180153,
+    "end_ms": 180528
+  },
+  {
+    "word": "\u2014",
+    "char_offset": 2348,
+    "start_ms": 180615,
+    "end_ms": 180715
+  },
+  {
+    "word": "including",
+    "char_offset": 2350,
+    "start_ms": 180768,
+    "end_ms": 181443
+  },
+  {
+    "word": "the",
+    "char_offset": 2360,
+    "start_ms": 181538,
+    "end_ms": 181763
+  },
+  {
+    "word": "CO",
+    "char_offset": 2364,
+    "start_ms": 181845,
+    "end_ms": 181995
+  },
+  {
+    "word": "\u2014",
+    "char_offset": 2367,
+    "start_ms": 182076,
+    "end_ms": 182176
+  },
+  {
+    "word": "start",
+    "char_offset": 2369,
+    "start_ms": 182230,
+    "end_ms": 182605
+  },
+  {
+    "word": "spilling",
+    "char_offset": 2375,
+    "start_ms": 182691,
+    "end_ms": 183291
+  },
+  {
+    "word": "back",
+    "char_offset": 2384,
+    "start_ms": 183384,
+    "end_ms": 183684
+  },
+  {
+    "word": "into",
+    "char_offset": 2389,
+    "start_ms": 183768,
+    "end_ms": 184068
+  },
+  {
+    "word": "the",
+    "char_offset": 2394,
+    "start_ms": 184153,
+    "end_ms": 184378
+  },
+  {
+    "word": "living",
+    "char_offset": 2398,
+    "start_ms": 184461,
+    "end_ms": 184911
+  },
+  {
+    "word": "space.",
+    "char_offset": 2405,
+    "start_ms": 184999,
+    "end_ms": 185449
+  },
+  {
+    "word": "Slowly.",
+    "char_offset": 2412,
+    "start_ms": 185538,
+    "end_ms": 186063
+  },
+  {
+    "word": "Invisibly.",
+    "char_offset": 2420,
+    "start_ms": 186153,
+    "end_ms": 186903
+  },
+  {
+    "word": "In",
+    "char_offset": 2431,
+    "start_ms": 186999,
+    "end_ms": 187149
+  },
+  {
+    "word": "the",
+    "char_offset": 2434,
+    "start_ms": 187230,
+    "end_ms": 187455
+  },
+  {
+    "word": "business,",
+    "char_offset": 2438,
+    "start_ms": 187538,
+    "end_ms": 188213
+  },
+  {
+    "word": "we",
+    "char_offset": 2448,
+    "start_ms": 188307,
+    "end_ms": 188457
+  },
+  {
+    "word": "call",
+    "char_offset": 2451,
+    "start_ms": 188538,
+    "end_ms": 188838
+  },
+  {
+    "word": "it",
+    "char_offset": 2456,
+    "start_ms": 188922,
+    "end_ms": 189072
+  },
+  {
+    "word": "backdrafting.",
+    "char_offset": 2459,
+    "start_ms": 189153,
+    "end_ms": 190128
+  },
+  {
+    "word": "In",
+    "char_offset": 2473,
+    "start_ms": 190230,
+    "end_ms": 190380
+  },
+  {
+    "word": "the",
+    "char_offset": 2476,
+    "start_ms": 190461,
+    "end_ms": 190686
+  },
+  {
+    "word": "real",
+    "char_offset": 2480,
+    "start_ms": 190768,
+    "end_ms": 191068
+  },
+  {
+    "word": "world,",
+    "char_offset": 2485,
+    "start_ms": 191153,
+    "end_ms": 191603
+  },
+  {
+    "word": "it's",
+    "char_offset": 2492,
+    "start_ms": 191691,
+    "end_ms": 191991
+  },
+  {
+    "word": "what",
+    "char_offset": 2497,
+    "start_ms": 192076,
+    "end_ms": 192376
+  },
+  {
+    "word": "put",
+    "char_offset": 2502,
+    "start_ms": 192461,
+    "end_ms": 192686
+  },
+  {
+    "word": "Patricia",
+    "char_offset": 2506,
+    "start_ms": 192768,
+    "end_ms": 193368
+  },
+  {
+    "word": "Sohn",
+    "char_offset": 2515,
+    "start_ms": 193461,
+    "end_ms": 193761
+  },
+  {
+    "word": "on",
+    "char_offset": 2520,
+    "start_ms": 193845,
+    "end_ms": 193995
+  },
+  {
+    "word": "her",
+    "char_offset": 2523,
+    "start_ms": 194076,
+    "end_ms": 194301
+  },
+  {
+    "word": "kitchen",
+    "char_offset": 2527,
+    "start_ms": 194384,
+    "end_ms": 194909
+  },
+  {
+    "word": "floor.",
+    "char_offset": 2535,
+    "start_ms": 194999,
+    "end_ms": 195449
+  },
+  {
+    "word": "Patricia",
+    "char_offset": 2542,
+    "start_ms": 195538,
+    "end_ms": 196138
+  },
+  {
+    "word": "Sohn",
+    "char_offset": 2551,
+    "start_ms": 196230,
+    "end_ms": 196530
+  },
+  {
+    "word": "spent",
+    "char_offset": 2556,
+    "start_ms": 196615,
+    "end_ms": 196990
+  },
+  {
+    "word": "eleven",
+    "char_offset": 2562,
+    "start_ms": 197076,
+    "end_ms": 197526
+  },
+  {
+    "word": "days",
+    "char_offset": 2569,
+    "start_ms": 197615,
+    "end_ms": 197915
+  },
+  {
+    "word": "in",
+    "char_offset": 2574,
+    "start_ms": 197999,
+    "end_ms": 198149
+  },
+  {
+    "word": "hospital.",
+    "char_offset": 2577,
+    "start_ms": 198230,
+    "end_ms": 198905
+  },
+  {
+    "word": "Hyperbaric",
+    "char_offset": 2587,
+    "start_ms": 198999,
+    "end_ms": 199749
+  },
+  {
+    "word": "oxygen",
+    "char_offset": 2598,
+    "start_ms": 199845,
+    "end_ms": 200295
+  },
+  {
+    "word": "therapy.",
+    "char_offset": 2605,
+    "start_ms": 200384,
+    "end_ms": 200984
+  },
+  {
+    "word": "Neurological",
+    "char_offset": 2614,
+    "start_ms": 201076,
+    "end_ms": 201976
+  },
+  {
+    "word": "monitoring.",
+    "char_offset": 2627,
+    "start_ms": 202076,
+    "end_ms": 202901
+  },
+  {
+    "word": "Cognitive",
+    "char_offset": 2639,
+    "start_ms": 202999,
+    "end_ms": 203674
+  },
+  {
+    "word": "testing.",
+    "char_offset": 2649,
+    "start_ms": 203768,
+    "end_ms": 204368
+  },
+  {
+    "word": "She",
+    "char_offset": 2658,
+    "start_ms": 204461,
+    "end_ms": 204686
+  },
+  {
+    "word": "was",
+    "char_offset": 2662,
+    "start_ms": 204768,
+    "end_ms": 204993
+  },
+  {
+    "word": "lucky.",
+    "char_offset": 2666,
+    "start_ms": 205076,
+    "end_ms": 205526
+  },
+  {
+    "word": "I",
+    "char_offset": 2673,
+    "start_ms": 205615,
+    "end_ms": 205715
+  },
+  {
+    "word": "don't",
+    "char_offset": 2675,
+    "start_ms": 205768,
+    "end_ms": 206143
+  },
+  {
+    "word": "use",
+    "char_offset": 2681,
+    "start_ms": 206230,
+    "end_ms": 206455
+  },
+  {
+    "word": "that",
+    "char_offset": 2685,
+    "start_ms": 206538,
+    "end_ms": 206838
+  },
+  {
+    "word": "word",
+    "char_offset": 2690,
+    "start_ms": 206922,
+    "end_ms": 207222
+  },
+  {
+    "word": "lightly",
+    "char_offset": 2695,
+    "start_ms": 207307,
+    "end_ms": 207832
+  },
+  {
+    "word": "in",
+    "char_offset": 2703,
+    "start_ms": 207922,
+    "end_ms": 208072
+  },
+  {
+    "word": "this",
+    "char_offset": 2706,
+    "start_ms": 208153,
+    "end_ms": 208453
+  },
+  {
+    "word": "job.",
+    "char_offset": 2711,
+    "start_ms": 208538,
+    "end_ms": 208838
+  },
+  {
+    "word": "The",
+    "char_offset": 2716,
+    "start_ms": 208922,
+    "end_ms": 209147
+  },
+  {
+    "word": "claim",
+    "char_offset": 2720,
+    "start_ms": 209230,
+    "end_ms": 209605
+  },
+  {
+    "word": "settles.",
+    "char_offset": 2726,
+    "start_ms": 209691,
+    "end_ms": 210291
+  },
+  {
+    "word": "I",
+    "char_offset": 2735,
+    "start_ms": 210384,
+    "end_ms": 210484
+  },
+  {
+    "word": "won't",
+    "char_offset": 2737,
+    "start_ms": 210538,
+    "end_ms": 210913
+  },
+  {
+    "word": "tell",
+    "char_offset": 2743,
+    "start_ms": 210999,
+    "end_ms": 211299
+  },
+  {
+    "word": "you",
+    "char_offset": 2748,
+    "start_ms": 211384,
+    "end_ms": 211609
+  },
+  {
+    "word": "the",
+    "char_offset": 2752,
+    "start_ms": 211691,
+    "end_ms": 211916
+  },
+  {
+    "word": "number.",
+    "char_offset": 2756,
+    "start_ms": 211999,
+    "end_ms": 212524
+  },
+  {
+    "word": "But",
+    "char_offset": 2764,
+    "start_ms": 212615,
+    "end_ms": 212840
+  },
+  {
+    "word": "I'll",
+    "char_offset": 2768,
+    "start_ms": 212922,
+    "end_ms": 213222
+  },
+  {
+    "word": "tell",
+    "char_offset": 2773,
+    "start_ms": 213307,
+    "end_ms": 213607
+  },
+  {
+    "word": "you",
+    "char_offset": 2778,
+    "start_ms": 213691,
+    "end_ms": 213916
+  },
+  {
+    "word": "it",
+    "char_offset": 2782,
+    "start_ms": 213999,
+    "end_ms": 214149
+  },
+  {
+    "word": "was",
+    "char_offset": 2785,
+    "start_ms": 214230,
+    "end_ms": 214455
+  },
+  {
+    "word": "significantly",
+    "char_offset": 2789,
+    "start_ms": 214538,
+    "end_ms": 215513
+  },
+  {
+    "word": "more",
+    "char_offset": 2803,
+    "start_ms": 215615,
+    "end_ms": 215915
+  },
+  {
+    "word": "than",
+    "char_offset": 2808,
+    "start_ms": 215999,
+    "end_ms": 216299
+  },
+  {
+    "word": "the",
+    "char_offset": 2813,
+    "start_ms": 216384,
+    "end_ms": 216609
+  },
+  {
+    "word": "cost",
+    "char_offset": 2817,
+    "start_ms": 216691,
+    "end_ms": 216991
+  },
+  {
+    "word": "of",
+    "char_offset": 2822,
+    "start_ms": 217076,
+    "end_ms": 217226
+  },
+  {
+    "word": "replacing",
+    "char_offset": 2825,
+    "start_ms": 217307,
+    "end_ms": 217982
+  },
+  {
+    "word": "a",
+    "char_offset": 2835,
+    "start_ms": 218076,
+    "end_ms": 218176
+  },
+  {
+    "word": "deteriorated",
+    "char_offset": 2837,
+    "start_ms": 218230,
+    "end_ms": 219130
+  },
+  {
+    "word": "vent",
+    "char_offset": 2850,
+    "start_ms": 219230,
+    "end_ms": 219530
+  },
+  {
+    "word": "connector.",
+    "char_offset": 2855,
+    "start_ms": 219615,
+    "end_ms": 220365
+  },
+  {
+    "word": "It",
+    "char_offset": 2866,
+    "start_ms": 220461,
+    "end_ms": 220611
+  },
+  {
+    "word": "always",
+    "char_offset": 2869,
+    "start_ms": 220691,
+    "end_ms": 221141
+  },
+  {
+    "word": "is.",
+    "char_offset": 2876,
+    "start_ms": 221230,
+    "end_ms": 221455
+  },
+  {
+    "word": "Patricia",
+    "char_offset": 2880,
+    "start_ms": 221538,
+    "end_ms": 222138
+  },
+  {
+    "word": "is",
+    "char_offset": 2889,
+    "start_ms": 222230,
+    "end_ms": 222380
+  },
+  {
+    "word": "doing",
+    "char_offset": 2892,
+    "start_ms": 222461,
+    "end_ms": 222836
+  },
+  {
+    "word": "alright",
+    "char_offset": 2898,
+    "start_ms": 222922,
+    "end_ms": 223447
+  },
+  {
+    "word": "now.",
+    "char_offset": 2906,
+    "start_ms": 223538,
+    "end_ms": 223838
+  },
+  {
+    "word": "Some",
+    "char_offset": 2911,
+    "start_ms": 223922,
+    "end_ms": 224222
+  },
+  {
+    "word": "memory",
+    "char_offset": 2916,
+    "start_ms": 224307,
+    "end_ms": 224757
+  },
+  {
+    "word": "gaps.",
+    "char_offset": 2923,
+    "start_ms": 224845,
+    "end_ms": 225220
+  },
+  {
+    "word": "She",
+    "char_offset": 2929,
+    "start_ms": 225307,
+    "end_ms": 225532
+  },
+  {
+    "word": "tires",
+    "char_offset": 2933,
+    "start_ms": 225615,
+    "end_ms": 225990
+  },
+  {
+    "word": "easily.",
+    "char_offset": 2939,
+    "start_ms": 226076,
+    "end_ms": 226601
+  },
+  {
+    "word": "She",
+    "char_offset": 2947,
+    "start_ms": 226815,
+    "end_ms": 227040
+  },
+  {
+    "word": "got",
+    "char_offset": 2951,
+    "start_ms": 227122,
+    "end_ms": 227347
+  },
+  {
+    "word": "a",
+    "char_offset": 2955,
+    "start_ms": 227430,
+    "end_ms": 227530
+  },
+  {
+    "word": "CO",
+    "char_offset": 2957,
+    "start_ms": 227584,
+    "end_ms": 227734
+  },
+  {
+    "word": "detector.",
+    "char_offset": 2960,
+    "start_ms": 227814,
+    "end_ms": 228489
+  },
+  {
+    "word": "First",
+    "char_offset": 2970,
+    "start_ms": 228584,
+    "end_ms": 228959
+  },
+  {
+    "word": "thing",
+    "char_offset": 2976,
+    "start_ms": 229045,
+    "end_ms": 229420
+  },
+  {
+    "word": "she",
+    "char_offset": 2982,
+    "start_ms": 229507,
+    "end_ms": 229732
+  },
+  {
+    "word": "did",
+    "char_offset": 2986,
+    "start_ms": 229814,
+    "end_ms": 230039
+  },
+  {
+    "word": "when",
+    "char_offset": 2990,
+    "start_ms": 230122,
+    "end_ms": 230422
+  },
+  {
+    "word": "she",
+    "char_offset": 2995,
+    "start_ms": 230507,
+    "end_ms": 230732
+  },
+  {
+    "word": "got",
+    "char_offset": 2999,
+    "start_ms": 230814,
+    "end_ms": 231039
+  },
+  {
+    "word": "home",
+    "char_offset": 3003,
+    "start_ms": 231122,
+    "end_ms": 231422
+  },
+  {
+    "word": "from",
+    "char_offset": 3008,
+    "start_ms": 231507,
+    "end_ms": 231807
+  },
+  {
+    "word": "the",
+    "char_offset": 3013,
+    "start_ms": 231891,
+    "end_ms": 232116
+  },
+  {
+    "word": "hospital.",
+    "char_offset": 3017,
+    "start_ms": 232199,
+    "end_ms": 232874
+  },
+  {
+    "word": "Her",
+    "char_offset": 3027,
+    "start_ms": 232968,
+    "end_ms": 233193
+  },
+  {
+    "word": "son",
+    "char_offset": 3031,
+    "start_ms": 233276,
+    "end_ms": 233501
+  },
+  {
+    "word": "installed",
+    "char_offset": 3035,
+    "start_ms": 233584,
+    "end_ms": 234259
+  },
+  {
+    "word": "it",
+    "char_offset": 3045,
+    "start_ms": 234353,
+    "end_ms": 234503
+  },
+  {
+    "word": "himself.",
+    "char_offset": 3048,
+    "start_ms": 234584,
+    "end_ms": 235184
+  },
+  {
+    "word": "I",
+    "char_offset": 3057,
+    "start_ms": 235276,
+    "end_ms": 235376
+  },
+  {
+    "word": "find",
+    "char_offset": 3059,
+    "start_ms": 235430,
+    "end_ms": 235730
+  },
+  {
+    "word": "that",
+    "char_offset": 3064,
+    "start_ms": 235814,
+    "end_ms": 236114
+  },
+  {
+    "word": "part",
+    "char_offset": 3069,
+    "start_ms": 236199,
+    "end_ms": 236499
+  },
+  {
+    "word": "hard",
+    "char_offset": 3074,
+    "start_ms": 236584,
+    "end_ms": 236884
+  },
+  {
+    "word": "to",
+    "char_offset": 3079,
+    "start_ms": 236968,
+    "end_ms": 237118
+  },
+  {
+    "word": "read,",
+    "char_offset": 3082,
+    "start_ms": 237199,
+    "end_ms": 237574
+  },
+  {
+    "word": "every",
+    "char_offset": 3088,
+    "start_ms": 237660,
+    "end_ms": 238035
+  },
+  {
+    "word": "time",
+    "char_offset": 3094,
+    "start_ms": 238122,
+    "end_ms": 238422
+  },
+  {
+    "word": "I",
+    "char_offset": 3099,
+    "start_ms": 238507,
+    "end_ms": 238607
+  },
+  {
+    "word": "look",
+    "char_offset": 3101,
+    "start_ms": 238660,
+    "end_ms": 238960
+  },
+  {
+    "word": "at",
+    "char_offset": 3106,
+    "start_ms": 239045,
+    "end_ms": 239195
+  },
+  {
+    "word": "the",
+    "char_offset": 3109,
+    "start_ms": 239276,
+    "end_ms": 239501
+  },
+  {
+    "word": "file.",
+    "char_offset": 3113,
+    "start_ms": 239584,
+    "end_ms": 239959
+  },
+  {
+    "word": "Not",
+    "char_offset": 3119,
+    "start_ms": 240045,
+    "end_ms": 240270
+  },
+  {
+    "word": "because",
+    "char_offset": 3123,
+    "start_ms": 240353,
+    "end_ms": 240878
+  },
+  {
+    "word": "it's",
+    "char_offset": 3131,
+    "start_ms": 240968,
+    "end_ms": 241268
+  },
+  {
+    "word": "sad",
+    "char_offset": 3136,
+    "start_ms": 241353,
+    "end_ms": 241578
+  },
+  {
+    "word": "\u2014",
+    "char_offset": 3140,
+    "start_ms": 241660,
+    "end_ms": 241760
+  },
+  {
+    "word": "though",
+    "char_offset": 3142,
+    "start_ms": 241814,
+    "end_ms": 242264
+  },
+  {
+    "word": "it",
+    "char_offset": 3149,
+    "start_ms": 242353,
+    "end_ms": 242503
+  },
+  {
+    "word": "is",
+    "char_offset": 3152,
+    "start_ms": 242583,
+    "end_ms": 242733
+  },
+  {
+    "word": "\u2014",
+    "char_offset": 3155,
+    "start_ms": 242814,
+    "end_ms": 242914
+  },
+  {
+    "word": "but",
+    "char_offset": 3157,
+    "start_ms": 242968,
+    "end_ms": 243193
+  },
+  {
+    "word": "because",
+    "char_offset": 3161,
+    "start_ms": 243276,
+    "end_ms": 243801
+  },
+  {
+    "word": "of",
+    "char_offset": 3169,
+    "start_ms": 243891,
+    "end_ms": 244041
+  },
+  {
+    "word": "how",
+    "char_offset": 3172,
+    "start_ms": 244122,
+    "end_ms": 244347
+  },
+  {
+    "word": "simple",
+    "char_offset": 3176,
+    "start_ms": 244430,
+    "end_ms": 244880
+  },
+  {
+    "word": "it",
+    "char_offset": 3183,
+    "start_ms": 244968,
+    "end_ms": 245118
+  },
+  {
+    "word": "was.",
+    "char_offset": 3186,
+    "start_ms": 245199,
+    "end_ms": 245499
+  },
+  {
+    "word": "How",
+    "char_offset": 3191,
+    "start_ms": 245583,
+    "end_ms": 245808
+  },
+  {
+    "word": "close",
+    "char_offset": 3195,
+    "start_ms": 245891,
+    "end_ms": 246266
+  },
+  {
+    "word": "she",
+    "char_offset": 3201,
+    "start_ms": 246353,
+    "end_ms": 246578
+  },
+  {
+    "word": "came.",
+    "char_offset": 3205,
+    "start_ms": 246660,
+    "end_ms": 247035
+  },
+  {
+    "word": "And",
+    "char_offset": 3211,
+    "start_ms": 247122,
+    "end_ms": 247347
+  },
+  {
+    "word": "how",
+    "char_offset": 3215,
+    "start_ms": 247430,
+    "end_ms": 247655
+  },
+  {
+    "word": "ordinary",
+    "char_offset": 3219,
+    "start_ms": 247737,
+    "end_ms": 248337
+  },
+  {
+    "word": "the",
+    "char_offset": 3228,
+    "start_ms": 248430,
+    "end_ms": 248655
+  },
+  {
+    "word": "failure",
+    "char_offset": 3232,
+    "start_ms": 248737,
+    "end_ms": 249262
+  },
+  {
+    "word": "was",
+    "char_offset": 3240,
+    "start_ms": 249353,
+    "end_ms": 249578
+  },
+  {
+    "word": "that",
+    "char_offset": 3244,
+    "start_ms": 249660,
+    "end_ms": 249960
+  },
+  {
+    "word": "brought",
+    "char_offset": 3249,
+    "start_ms": 250045,
+    "end_ms": 250570
+  },
+  {
+    "word": "her",
+    "char_offset": 3257,
+    "start_ms": 250660,
+    "end_ms": 250885
+  },
+  {
+    "word": "there.",
+    "char_offset": 3261,
+    "start_ms": 250968,
+    "end_ms": 251418
+  },
+  {
+    "word": "No",
+    "char_offset": 3268,
+    "start_ms": 251506,
+    "end_ms": 251656
+  },
+  {
+    "word": "explosion.",
+    "char_offset": 3271,
+    "start_ms": 251737,
+    "end_ms": 252487
+  },
+  {
+    "word": "No",
+    "char_offset": 3282,
+    "start_ms": 252583,
+    "end_ms": 252733
+  },
+  {
+    "word": "fire.",
+    "char_offset": 3285,
+    "start_ms": 252814,
+    "end_ms": 253189
+  },
+  {
+    "word": "Just",
+    "char_offset": 3291,
+    "start_ms": 253276,
+    "end_ms": 253576
+  },
+  {
+    "word": "a",
+    "char_offset": 3296,
+    "start_ms": 253660,
+    "end_ms": 253760
+  },
+  {
+    "word": "vent",
+    "char_offset": 3298,
+    "start_ms": 253814,
+    "end_ms": 254114
+  },
+  {
+    "word": "connector",
+    "char_offset": 3303,
+    "start_ms": 254199,
+    "end_ms": 254874
+  },
+  {
+    "word": "that",
+    "char_offset": 3313,
+    "start_ms": 254968,
+    "end_ms": 255268
+  },
+  {
+    "word": "nobody",
+    "char_offset": 3318,
+    "start_ms": 255353,
+    "end_ms": 255803
+  },
+  {
+    "word": "replaced,",
+    "char_offset": 3325,
+    "start_ms": 255891,
+    "end_ms": 256566
+  },
+  {
+    "word": "and",
+    "char_offset": 3335,
+    "start_ms": 256660,
+    "end_ms": 256885
+  },
+  {
+    "word": "a",
+    "char_offset": 3339,
+    "start_ms": 256968,
+    "end_ms": 257068
+  },
+  {
+    "word": "house",
+    "char_offset": 3341,
+    "start_ms": 257122,
+    "end_ms": 257497
+  },
+  {
+    "word": "that",
+    "char_offset": 3347,
+    "start_ms": 257583,
+    "end_ms": 257883
+  },
+  {
+    "word": "kept",
+    "char_offset": 3352,
+    "start_ms": 257968,
+    "end_ms": 258268
+  },
+  {
+    "word": "the",
+    "char_offset": 3357,
+    "start_ms": 258352,
+    "end_ms": 258577
+  },
+  {
+    "word": "cold",
+    "char_offset": 3361,
+    "start_ms": 258660,
+    "end_ms": 258960
+  },
+  {
+    "word": "out",
+    "char_offset": 3366,
+    "start_ms": 259045,
+    "end_ms": 259270
+  },
+  {
+    "word": "and",
+    "char_offset": 3370,
+    "start_ms": 259352,
+    "end_ms": 259577
+  },
+  {
+    "word": "the",
+    "char_offset": 3374,
+    "start_ms": 259660,
+    "end_ms": 259885
+  },
+  {
+    "word": "CO",
+    "char_offset": 3378,
+    "start_ms": 259968,
+    "end_ms": 260118
+  },
+  {
+    "word": "in.",
+    "char_offset": 3381,
+    "start_ms": 260199,
+    "end_ms": 260424
+  },
+  {
+    "word": "I'm",
+    "char_offset": 3385,
+    "start_ms": 260506,
+    "end_ms": 260731
+  },
+  {
+    "word": "Ray",
+    "char_offset": 3389,
+    "start_ms": 260814,
+    "end_ms": 261039
+  },
+  {
+    "word": "Colt.",
+    "char_offset": 3393,
+    "start_ms": 261122,
+    "end_ms": 261497
+  },
+  {
+    "word": "I",
+    "char_offset": 3399,
+    "start_ms": 261583,
+    "end_ms": 261683
+  },
+  {
+    "word": "follow",
+    "char_offset": 3401,
+    "start_ms": 261737,
+    "end_ms": 262187
+  },
+  {
+    "word": "the",
+    "char_offset": 3408,
+    "start_ms": 262276,
+    "end_ms": 262501
+  },
+  {
+    "word": "money.",
+    "char_offset": 3412,
+    "start_ms": 262583,
+    "end_ms": 263033
+  },
+  {
+    "word": "And",
+    "char_offset": 3419,
+    "start_ms": 263122,
+    "end_ms": 263347
+  },
+  {
+    "word": "the",
+    "char_offset": 3423,
+    "start_ms": 263429,
+    "end_ms": 263654
+  },
+  {
+    "word": "money,",
+    "char_offset": 3427,
+    "start_ms": 263737,
+    "end_ms": 264187
+  },
+  {
+    "word": "as",
+    "char_offset": 3434,
+    "start_ms": 264275,
+    "end_ms": 264425
+  },
+  {
+    "word": "always,",
+    "char_offset": 3437,
+    "start_ms": 264506,
+    "end_ms": 265031
+  },
+  {
+    "word": "led",
+    "char_offset": 3445,
+    "start_ms": 265122,
+    "end_ms": 265347
+  },
+  {
+    "word": "me",
+    "char_offset": 3449,
+    "start_ms": 265429,
+    "end_ms": 265579
+  },
+  {
+    "word": "back",
+    "char_offset": 3452,
+    "start_ms": 265660,
+    "end_ms": 265960
+  },
+  {
+    "word": "here",
+    "char_offset": 3457,
+    "start_ms": 266045,
+    "end_ms": 266345
+  },
+  {
+    "word": "\u2014",
+    "char_offset": 3462,
+    "start_ms": 266429,
+    "end_ms": 266529
+  },
+  {
+    "word": "to",
+    "char_offset": 3464,
+    "start_ms": 266583,
+    "end_ms": 266733
+  },
+  {
+    "word": "the",
+    "char_offset": 3467,
+    "start_ms": 266814,
+    "end_ms": 267039
+  },
+  {
+    "word": "work",
+    "char_offset": 3471,
+    "start_ms": 267122,
+    "end_ms": 267422
+  },
+  {
+    "word": "that",
+    "char_offset": 3476,
+    "start_ms": 267506,
+    "end_ms": 267806
+  },
+  {
+    "word": "was",
+    "char_offset": 3481,
+    "start_ms": 267891,
+    "end_ms": 268116
+  },
+  {
+    "word": "skipped,",
+    "char_offset": 3485,
+    "start_ms": 268199,
+    "end_ms": 268799
+  },
+  {
+    "word": "to",
+    "char_offset": 3494,
+    "start_ms": 268891,
+    "end_ms": 269041
+  },
+  {
+    "word": "the",
+    "char_offset": 3497,
+    "start_ms": 269122,
+    "end_ms": 269347
+  },
+  {
+    "word": "code",
+    "char_offset": 3501,
+    "start_ms": 269429,
+    "end_ms": 269729
+  },
+  {
+    "word": "that",
+    "char_offset": 3506,
+    "start_ms": 269814,
+    "end_ms": 270114
+  },
+  {
+    "word": "was",
+    "char_offset": 3511,
+    "start_ms": 270198,
+    "end_ms": 270423
+  },
+  {
+    "word": "ignored,",
+    "char_offset": 3515,
+    "start_ms": 270506,
+    "end_ms": 271106
+  },
+  {
+    "word": "and",
+    "char_offset": 3524,
+    "start_ms": 271198,
+    "end_ms": 271423
+  },
+  {
+    "word": "to",
+    "char_offset": 3528,
+    "start_ms": 271506,
+    "end_ms": 271656
+  },
+  {
+    "word": "a",
+    "char_offset": 3531,
+    "start_ms": 271737,
+    "end_ms": 271837
+  },
+  {
+    "word": "woman",
+    "char_offset": 3533,
+    "start_ms": 271891,
+    "end_ms": 272266
+  },
+  {
+    "word": "who",
+    "char_offset": 3539,
+    "start_ms": 272352,
+    "end_ms": 272577
+  },
+  {
+    "word": "almost",
+    "char_offset": 3543,
+    "start_ms": 272660,
+    "end_ms": 273110
+  },
+  {
+    "word": "didn't",
+    "char_offset": 3550,
+    "start_ms": 273198,
+    "end_ms": 273648
+  },
+  {
+    "word": "make",
+    "char_offset": 3557,
+    "start_ms": 273737,
+    "end_ms": 274037
+  },
+  {
+    "word": "it",
+    "char_offset": 3562,
+    "start_ms": 274121,
+    "end_ms": 274271
+  },
+  {
+    "word": "to",
+    "char_offset": 3565,
+    "start_ms": 274352,
+    "end_ms": 274502
+  },
+  {
+    "word": "spring.",
+    "char_offset": 3568,
+    "start_ms": 274583,
+    "end_ms": 275108
+  },
+  {
+    "word": "This",
+    "char_offset": 3576,
+    "start_ms": 275198,
+    "end_ms": 275498
+  },
+  {
+    "word": "has",
+    "char_offset": 3581,
+    "start_ms": 275583,
+    "end_ms": 275808
+  },
+  {
+    "word": "been",
+    "char_offset": 3585,
+    "start_ms": 275891,
+    "end_ms": 276191
+  },
+  {
+    "word": "The",
+    "char_offset": 3590,
+    "start_ms": 276275,
+    "end_ms": 276500
+  },
+  {
+    "word": "Gas",
+    "char_offset": 3594,
+    "start_ms": 276583,
+    "end_ms": 276808
+  },
+  {
+    "word": "Files.",
+    "char_offset": 3598,
+    "start_ms": 276891,
+    "end_ms": 277341
+  },
+  {
+    "word": "Stay",
+    "char_offset": 3605,
+    "start_ms": 277429,
+    "end_ms": 277729
+  },
+  {
+    "word": "sharp",
+    "char_offset": 3610,
+    "start_ms": 277814,
+    "end_ms": 278189
+  },
+  {
+    "word": "out",
+    "char_offset": 3616,
+    "start_ms": 278275,
+    "end_ms": 278500
+  },
+  {
+    "word": "there.",
+    "char_offset": 3620,
+    "start_ms": 278583,
+    "end_ms": 279033
+  }
+]
